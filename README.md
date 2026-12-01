@@ -97,4 +97,4 @@ The objective of this project is to develop practical SQL skills by designing a 
 
 ## Author
 
-BCA Graduate
+Bharath. V. Raju
